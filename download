@@ -1,8 +1,0 @@
-/build/
-/out/
-*.class
-.idea/
-.vscode/
-.DS_Store
-*.log
-.env
